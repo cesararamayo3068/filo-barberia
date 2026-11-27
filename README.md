@@ -8,6 +8,27 @@ Aplicación web para organizar turnos, clientes, servicios y barberos. Desarroll
 
 *Captura de la aplicación con datos de demostración.*
 
+<details>
+<summary>Ver más capturas: acceso, clientes, servicios y nuevo turno</summary>
+
+### Acceso de administrador
+
+![Acceso de administrador de Filo](docs/images/login.jpg)
+
+### Clientes
+
+![Clientes de demostración y acceso a sus fichas](docs/images/clientes.jpg)
+
+### Servicios
+
+![Catálogo de servicios con precios y duración](docs/images/servicios.jpg)
+
+### Nuevo turno
+
+![Formulario de reserva con cliente, servicio y barbero](docs/images/nuevo-turno.jpg)
+
+</details>
+
 ## Funcionalidades
 
 - Agenda diaria y semanal, con filtro por barbero.
